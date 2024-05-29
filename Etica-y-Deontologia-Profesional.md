@@ -121,7 +121,19 @@ En la ciudad de Córdoba Capital, Provincia de Córdoba, a los 25 días del mes 
 
 ## 3. Describir qué requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente.
 
-***
+Los requerimientos que deben cumplir el código programado y las bases de datos, según la legislación vigente, se refieren a los criterios y normas establecidos por la ley para garantizar la seguridad, privacidad y protección de los datos.
+
+En primer lugar, el código programado debe cumplir con las leyes y reglamentos en materia de protección de datos personales. Esto implica que debe haber un consentimiento expreso por parte del usuario para recopilar y utilizar sus datos personales. Además, se deben implementar medidas técnicas y organizativas adecuadas para asegurar la confidencialidad e integridad de estos datos.
+
+Asimismo, el código programado debe tener en cuenta las normativas sobre propiedad intelectual. Esto significa que no se pueden utilizar o copiar programas o bases de datos sin autorización previa del titular de los derechos.
+
+En cuanto a las bases de datos, también deben cumplir con requisitos específicos. Por ejemplo, es necesario contar con políticas claras sobre el uso y acceso a los datos almacenados. Además, se debe garantizar su integridad mediante copias de seguridad periódicas.
+
+Adicionalmente, es fundamental respetar la legislación vigente en materia de ciberseguridad. Esto implica tomar medidas para prevenir ataques informáticos y evitar filtraciones o robos de información.
+
+En resumen, tanto el código programado como las bases de datos deben cumplir con los requerimientos establecidos por la legislación vigente en relación a protección de datos personales, propiedad intelectual y ciberseguridad. Estos requisitos buscan garantizar una adecuada gestión y protección de la información en línea con las normas legales existentes.
+Si el código es replicado, la ley de propiedad intelectual puede salvaguardar a ARGBroker mediante diversas medidas. En primer lugar, ARGBroker puede registrar el código como una obra protegida por derechos de autor, lo cual le otorga la exclusividad sobre su reproducción y distribución. Además, la empresa puede implementar medidas de seguridad para proteger su código, como el cifrado o la inserción de marcas de agua digitales.
+
 
 ## 4. Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de software.
 
@@ -133,7 +145,10 @@ En la ciudad de Córdoba Capital, Provincia de Córdoba, a los 25 días del mes 
 
 ## 6. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar a ARGBroker.
 
-***
+En caso de que se descubra una replicación ilícita del código, ARGBroker puede emprender acciones legales para hacer valer sus derechos. Esto implica presentar una demanda por infracción de derechos de autor contra los responsables y solicitar indemnización por los daños provocados. También se pueden solicitar medidas cautelares para detener la replicación y evitar un mayor perjuicio a ARGBroker.
+
+ Es importante destacar que la ley de propiedad intelectual también protege otros aspectos relacionados con el software, como las patentes o los diseños industriales. Por lo tanto, si ARGBroker ha desarrollado alguna innovación técnica única en su código, podría considerar solicitar una patente para salvaguardarla.
+
 
 ## 7. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían actuar los demás.
 
@@ -145,7 +160,8 @@ En la ciudad de Córdoba Capital, Provincia de Córdoba, a los 25 días del mes 
 
 ## 9. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a ARGBroker.
 
-***
+Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, ARGBroker estaría respaldado por un instrumento legal llamado acuerdo de propiedad intelectual. Este acuerdo protege los derechos de autor y establece las condiciones bajo las cuales se puede utilizar el código desarrollado por ARGBroker. Si se descubre que algún miembro del grupo ha infringido este acuerdo al reutilizar el código sin permiso para beneficio personal fuera del ámbito acordado, ARGBroker podría tomar medidas legales para proteger sus derechos y reclamar daños y perjuicios si corresponde. Este instrumento legal garantiza que la propiedad intelectual de ARGBroker esté debidamente protegida y respetada en caso de mal uso o infracción por parte de los integrantes del grupo.
+
 
 ## 10. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker.
 
@@ -157,7 +173,7 @@ En la ciudad de Córdoba Capital, Provincia de Córdoba, a los 25 días del mes 
 
 ## 12. Cuando los programadores de ARGBroker incurren en una negligencia, a que instrumento legal se acude y quien.
 
-***
+Cuando los programadores de ARGBroker incurren en una negligencia, se recurre a un instrumento legal llamado contrato de servicio o acuerdo de nivel de servicio (SLA, por sus siglas en inglés). En este documento se establecen las responsabilidades y obligaciones tanto del proveedor como del cliente. Si la negligencia resulta en daños o pérdidas para el cliente, éste puede presentar una demanda contra ARGBroker para buscar la reparación correspondiente
 
 ## 13. Cómo ARGBroker debe implementar seguridad según la Ley de Protección de Datos Personales.
 
@@ -169,5 +185,10 @@ En la ciudad de Córdoba Capital, Provincia de Córdoba, a los 25 días del mes 
 
 ## 15. Si un usuario denuncia a ARGBroker por divulgación de sus datos personales, a que legislación recurrió el mismo y como ARGBroker puede respaldarse jurídicamente.
 
-***
+Si un usuario denuncia a ARGBroker por divulgación de sus datos personales, el mismo puede recurrir a la legislación de protección de datos y privacidad vigente en su jurisdicción. 
+Para respaldar jurídicamente, ARGBroker debe asegurarse de cumplir con las regulaciones aplicables y contar con políticas y procedimientos adecuados para proteger los datos personales. Es importante que tenga consentimiento informado y válido del usuario para recopilar, procesar y divulgar sus datos personales. Debe garantizar la confidencialidad y seguridad adecuada al manejar esta información.
+
+Además, ARGBroker debe tener establecido un aviso de privacidad claro que informe al usuario sobre cómo se utilizan sus datos personales, cuáles son los derechos que tiene sobre ellos y cómo ejercerlos. En caso de una denuncia por divulgación indebida, ARGBroker deberá demostrar que ha tomado todas las medidas razonables para prevenir dicha divulgación no autorizada o ilegal.
+
+
 

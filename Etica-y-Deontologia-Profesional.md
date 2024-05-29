@@ -125,17 +125,19 @@ En todo el territorio de la Provincia de Córdoba queda sujeto a lo que prescrib
 Artículo 2 
 Solo podrán ejercer las profesiones a que se refiere el artículo anterior: 
   
-Personas que posean títulos en carreras de Ciencias informáticas que expidan las Universidades Argentinas. 
-⦁Personas que posean títulos en carreras de Ciencias informáticas expedidos por Universidades o instituciones Profesionales extranjeras revalidados por una Universidad Argentina. 
-⦁Personas que posean títulos oficiales reconocidos a nivel nacional o provincial en carreras de Ciencias informáticas de nivel terciario como mínimo, con habilitación profesional comprendida entre los conocimientos enumerados en el Artículo 10, incisos 1,2 y 3 como mínimo. Dichos títulos son aquellos que se alcanzan con tres (3) o más años lectivos de estudio. 
-⦁Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo, y que demuestren fehacientemente pertenecer o haber pertenecido durante el ultimo aiio a otro Consejo Profesional en Ciencias informáticas def pafs, siempre que cumplan con las condiciones exigidas en el Artículo 3, incisos 1 al 4 de esta Ley. 
-⦁Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo y par (mica vez, que acrediten fehacientemente en el artículo siguiente. 
+* Personas que posean títulos en carreras de Ciencias informáticas que expidan las Universidades Argentinas. 
+* Personas que posean títulos en carreras de Ciencias informáticas expedidos por Universidades o instituciones Profesionales extranjeras revalidados por una Universidad Argentina. 
+* Personas que posean títulos oficiales reconocidos a nivel nacional o provincial en carreras de Ciencias informáticas de nivel terciario como mínimo, con habilitación profesional comprendida entre los conocimientos enumerados en el Artículo 10, incisos 1,2 y 3 como mínimo. Dichos títulos son aquellos que se alcanzan con tres (3) o más años lectivos de estudio.
+* Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo, y que demuestren fehacientemente pertenecer o haber pertenecido durante el ultimo aiio a otro Consejo Profesional en Ciencias informáticas def pafs, siempre que cumplan con las condiciones exigidas en el Artículo 3, incisos 1 al 4 de esta Ley. 
+* Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo y par (mica vez, que acrediten fehacientemente en el artículo siguiente.
+ 
 Artículo 30 
 Regirán el Consejo las siguientes autoridades: 
   
-⦁La Asamblea de los matriculados. 
-⦁El Consejo Directivo. 
-⦁Un Revisor de Cuentas, el Tribunal Arbitral y de Disciplina y el Consejo Académico Asesor. 
+* La Asamblea de los matriculados. 
+* El Consejo Directivo. 
+* Un Revisor de Cuentas, el Tribunal Arbitral y de Disciplina y el Consejo Académico Asesor. 
+
 Para ejercer la profesión de sistemas o informática a nivel provincial, los profesionales deben matricularse ante el Consejo Profesional de Ciencias Informáticas. 
 Los requisitos son: 
 Poseer título universitario habilitante en alguna de las especialidades afines a las TIC, como Analista de Sistemas, Ingeniería en Sistemas, Ingeniería Informática, etc. El título debe estar reconocido por el Ministerio de Educación de la Nación. 

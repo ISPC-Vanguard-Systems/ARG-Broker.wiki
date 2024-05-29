@@ -15,7 +15,7 @@ ARGBroker se rige en términos legales por el siguiente contrato constitutivo de
 <br>
   En Ciudad de Córdoba, a 25 de Mayo de 2024.
 <br> <br>
-De una parte:
+De una parte:<b></b>
 <br> <br>
 <b>Nombre del Socio</b>, mayor de edad, con domicilio en <b>Dirección del Socio</b>, y con D.N.I. <b>DNI del Socio</b>, en adelante, el Socio 1.
 <br> <br>
@@ -117,12 +117,14 @@ En la ciudad de Córdoba Capital, Provincia de Córdoba, a los 25 días del mes 
 
 ## 2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
 
-LEY 7642/87 
+<b>LEY 7642/87 </b>
  
-Artículo 1 
+<b>Artículo 1 </b>
+
 En todo el territorio de la Provincia de Córdoba queda sujeto a lo que prescribe la presente ley y a las disposiciones reglamentarias que se dicten, el ejercicio de las profesiones en Ciencias informáticas. A tal fin es obligatoria la inscripción de la matrícula que le otorgue el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba. 
   
-Artículo 2 
+<b>Artículo 2 </b>
+ 
 Solo podrán ejercer las profesiones a que se refiere el artículo anterior: 
   
 * Personas que posean títulos en carreras de Ciencias informáticas que expidan las Universidades Argentinas. 
@@ -131,7 +133,8 @@ Solo podrán ejercer las profesiones a que se refiere el artículo anterior:
 * Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo, y que demuestren fehacientemente pertenecer o haber pertenecido durante el ultimo aiio a otro Consejo Profesional en Ciencias informáticas def pafs, siempre que cumplan con las condiciones exigidas en el Artículo 3, incisos 1 al 4 de esta Ley. 
 * Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo y par (mica vez, que acrediten fehacientemente en el artículo siguiente.
  
-Artículo 30 
+<b>Artículo 30</b>
+ 
 Regirán el Consejo las siguientes autoridades: 
   
 * La Asamblea de los matriculados. 
@@ -140,11 +143,12 @@ Regirán el Consejo las siguientes autoridades:
 
 Para ejercer la profesión de sistemas o informática a nivel provincial, los profesionales deben matricularse ante el Consejo Profesional de Ciencias Informáticas. 
 Los requisitos son: 
-Poseer título universitario habilitante en alguna de las especialidades afines a las TIC, como Analista de Sistemas, Ingeniería en Sistemas, Ingeniería Informática, etc. El título debe estar reconocido por el Ministerio de Educación de la Nación. 
-Presentar en el Consejo Profesional de la provincia donde se reside y se pretende ejercer la documentación personal requerida. Generalmente DNI, título profesional, domicilio real, datos de contacto, etc. 
-Abonar las tasas de matriculación iniciales y la cuota anual para mantener la matrícula activa. 
-Aceptar y regirse por el código de ética y buenas prácticas definido por el Consejo Profesional. 
-Una vez realizados estos pasos, el profesional de sistemas o informática queda habilitado, registrado e inscrito en el Consejo Profesional de su provincia para ejercer legalmente la profesión. 
+
+* Poseer título universitario habilitante en alguna de las especialidades afines a las TIC, como Analista de Sistemas, Ingeniería en Sistemas, Ingeniería Informática, etc. El título debe estar reconocido por el Ministerio de Educación de la Nación. 
+* Presentar en el Consejo Profesional de la provincia donde se reside y se pretende ejercer la documentación personal requerida. Generalmente DNI, título profesional, domicilio real, datos de contacto, etc. 
+* Abonar las tasas de matriculación iniciales y la cuota anual para mantener la matrícula activa. 
+* Aceptar y regirse por el código de ética y buenas prácticas definido por el Consejo Profesional. 
+* Una vez realizados estos pasos, el profesional de sistemas o informática queda habilitado, registrado e inscrito en el Consejo Profesional de su provincia para ejercer legalmente la profesión. 
 
 
 ***
@@ -166,21 +170,54 @@ Si el código es replicado, la ley de propiedad intelectual puede salvaguardar a
 
 
 ## 4. Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de software.
+Los pasos que debe seguir ARGBroker para formar parte del Registro Nacional de Software son los siguiente:
+
+- <b>Consultar los requisitos:</b> este paso inicial es crucial para garantizar que el software cumple con los criterios establecidos por la Dirección Nacional del Derecho de Autor (DNDA) para su registro.
+  - ¿Qué se debe revisar?
+    - <b>Requisitos generales:</b> Se aplican a todos los tipos de software, como la titularidad, la originalidad y la licitud del software.
+    - <b>Requisitos específicos:</b> Varían según el tipo de software, por ejemplo, características técnicas para software de videojuegos o documentación específica para software educativo.
+
+- <b>Crear una cuenta de usuario:</b> esto nos va a permitir acceder al sistema de registro en línea y gestionar la solicitud de manera segura. La cuenta vincula al titular del software con el trámite y facilita el seguimiento del proceso.
+  - ¿Qué información se requiere?
+    - Datos personales o de la empresa titular del software.
+    - Dirección de correo electrónico válida para recibir notificaciones y comunicaciones.
+    - Contraseña segura para proteger el acceso a la cuenta y la información del software.
+
+- <b>Completar el formulario de solicitud:</b> es el instrumento principal para proporcionar la información detallada sobre el software a la DNDA.
+  - <b>¿Qué datos se solicitan?</b>
+    - <b>Datos del titular:</b> Nombre completo, domicilio, DNI o CUIT, según el caso.
+    - <b>Datos del software:</b> Título, descripción detallada, fecha de creación, plataforma, lenguaje de programación, tipo de licencia, etc.
+    - <b>Anexos:</b> Código fuente o material auxiliar que respalde la información proporcionada.
+
+- <b>Pagar la tasa de registro:</b> la tasa de registro cubre los costos administrativos y operativos asociados al trámite. El pago se puede efectuar a través de los medios de pago habilitados por el sistema, como tarjetas de crédito, débito o transferencias bancarias. El comprobante de pago debe adjuntarse a la solicitud.
+
+- <b>Presentar la solicitud:</b> Una vez completado el formulario, adjuntados los documentos requeridos y realizado el pago de la tasa, la solicitud se envía de manera electrónica a través del sistema del Registro Nacional de Software. La DNDA recibe la solicitud, la revisa y verifica que se cumplan todos los requisitos. Si la solicitud está completa y correcta, se inicia el proceso de registro.
+
+- <b>Revisar la solicitud:</b> La DNDA revisa meticulosamente la información proporcionada en la solicitud, el código fuente o material auxiliar y el comprobante de pago. Si toda la información esta correcta se emite la certificación.
+
+- <b>Recibir el certificado de registro:</b> El certificado de registro es un documento oficial que acredita que el software ha sido registrado ante la DNDA. Proporciona presunción de autoría, fecha cierta de creación y protección contra el plagio. 
+
+- <b>Publicación del registro:</b> La publicación del registro en el Boletín Oficial de la República Argentina da publicidad al hecho y permite a terceros conocer la existencia del software registrado. Esto contribuye a proteger los derechos de propiedad intelectual del titular.
 
 ***
 
 ## 5. Si un integrante del grupo no realiza el trámite de matriculación, qué pena le corresponde a nivel provincial.
 
-(LEY 7642) 
- TÍTULO X: EJERCICIO ILEGAL DE LA PROFESIÓN 
-Artículo 36 
-Se comunicará al seria lado coma autor del ejercicio de la profesi6n comprendida en el Art. 1 de la Ley Nro. 7.642, sin estar inscripta en el Conseja Profesional con la correspondiente matrícula o quien se arrague indebidamente cualquiera de los títulos de las profesiones reglamentadas en la mencionada Ley, que se labrará un sumario prevenciones tendiente a calificar la conducta del encartado a fin de que pueda ejercer su derecho a defensa, explicándole los motivos del misma. Se aplicarán en tal case las Art. 66 y 67 de la Ley Nra. 7.642 en cuanto al procedimiento. Luego de cumplimentado tal extremo, el Consejo Directivo dictará el acto administrativo correspondiente, aplicando o no las multas pertinentes. Supletoriamente se regirá por las disposiciones de la Ley Nro. 6.658, reformada por la Ley Nro. 7.642. 
+<b>LEY 7642</b> 
+
+TÍTULO X: EJERCICIO ILEGAL DE LA PROFESIÓN 
+
+<b>Artículo 36 </b>
+
+Se comunicará al seria lado coma autor del ejercicio de la profesi6n comprendida en el Art. 1 de la Ley Nro. 7.642, sin estar inscripta en el Conseja Profesional con la correspondiente matrícula o quien se arrague indebidamente cualquiera de los títulos de las profesiones reglamentadas en la mencionada Ley, que se labrará un sumario prevenciones tendiente a calificar la conducta del encartado a fin de que pueda ejercer su derecho a defensa, explicándole los motivos del misma. Se aplicarán en tal case las Art. 66 y 67 de la Ley Nra. 7.642 en cuanto al procedimiento. Luego de cumplimentado tal extremo, el Consejo Directivo dictará el acto administrativo correspondiente, aplicando o no las multas pertinentes. Supletoriamente se regirá por las disposiciones de la Ley Nro. 6.658, reformada por la Ley Nro. 7.642.
+
 Si un profesional no realiza el trámite de matriculación en el Colegio Profesional correspondiente de la provincia de Córdoba para ejercer su profesión, puede incurrir en las siguientes sanciones: 
-Amonestación: Se realiza por escrito cuando se incumple con leves obligaciones formales o de trámite. 
-Multa: Puede oscilar entre 1 y 10 módulos (*), dependiendo de la gravedad de la falta. Se impone en caso de no haber efectuado la matrícula en tiempo y forma. 
-Suspensión del ejercicio profesional: Hasta 6 meses. Corresponde ante la reiteración de incumplimientos o cuando se ejerce sin estar colegiado. 
-Inhabilitación: De 1 a 3 años. Para quienes hayan sido sancionados con anterioridad con suspensión y vuelvan a incurrir en faltas. 
-Inhabilidad permanente: Suprime definitivamente la matrícula y la posibilidad de ejercer. Sólo se aplica en casos muy graves que atenten contra los deberes éticos. 
+
+* Amonestación: Se realiza por escrito cuando se incumple con leves obligaciones formales o de trámite. 
+* Multa: Puede oscilar entre 1 y 10 módulos (*), dependiendo de la gravedad de la falta. Se impone en caso de no haber efectuado la matrícula en tiempo y forma. 
+* Suspensión del ejercicio profesional: Hasta 6 meses. Corresponde ante la reiteración de incumplimientos o cuando se ejerce sin estar colegiado. 
+* Inhabilitación: De 1 a 3 años. Para quienes hayan sido sancionados con anterioridad con suspensión y vuelvan a incurrir en faltas. 
+* Inhabilidad permanente: Suprime definitivamente la matrícula y la posibilidad de ejercer. Sólo se aplica en casos muy graves que atenten contra los deberes éticos. 
 
 
 ***
@@ -194,18 +231,44 @@ En caso de que se descubra una replicación ilícita del código, ARGBroker pued
 
 ## 7. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían actuar los demás.
 
+Ante esta situación los pasos a seguir son:
+
+- <b>Determinar la gravedad de la infracción:</b> deben determinar la magnitud de la divulgación, incluyendo cantidad de datos afectados, el tipo de datos y a qué personas afecta este hecho.
+
+- <b>Recopilar la evidencia:</b> recolectar todas las pruebas que demuestren esta infracción como registros de la base de datos, correos electrónicos, etc. Documentar todas estas acciones para usarlo como evidencia en la investigación.
+
+- <b>Suspender al integrante involucrado:</b> se suspende al infractor de sus funciones, siguiendo los procedimientos establecidos en el contrato laboral. Informar a este de las razones de sus suspensión.
+
+- <b>Iniciar una investigación interna:</b> Con toda la información recabada se inicia una investigación con motivo de determinar qué acciones se deben tomar para con el acusado, se debe realizar la misma con personal capacitado en seguridad de la información, legal y recursos humanos.
+
+- <b>Presentar una denuncia penal:</b> si la divulgación de datos constituye un delito se debe presentar la denuncia correspondiente ante la fiscalía, aportando la evidencia obtenida en la investigación interna.
+
+- <b>Iniciar una acción civil:</b> si la divulgación ha causado daños en la empresa o a las personas que se han visto involucradas se debe iniciar una demanda civil contra el integrante involucrado en un juzgado civil y comercial, en la misma se deben aportar las pruebas recabadas en la investigación interna. Una vez hecho esto se le solicita al juez la reparación de los daños causados.
+
+- <b>Notificar a las autoridades de protección de datos:</b> si la divulgación de datos afecta a datos personales, notificar a la Agencia de Acceso a la Información Pública sobre la violacion de datos (esto en marco de la ley 25.326 de Protección de Datos Personales). 
+
+- <b>Informar a los clientes y/o socios:</b> si este hecho afecta a clientes o socios se les debe informar la situación y las medidas que se han tomado para solucionar los problemas. Se deben seguir todas las obligaciones legales de transparencia y mitigación de daños.
+
+- <b>Implementar medidas de seguridad:</b> una vez identificadas las áreas a mejorar se deben implementar las medidas necesarias para reforzar la seguridad a nivel técnico y organizativo para proteger la base de datos, como el control de acceso, el cifrado de datos, entre otras medidas.
+
 ***
 
 ## 8. Si un integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
 
 Ante la situación de que un integrante del grupo reutilice código desarrollado para un proyecto en común con fines personales sin autorización, desde el punto de vista legal los pasos a seguir serían: 
- Solicitar por escrito al integrante la devolución inmediata de todo el código y material desarrollado, dejando constancia de que es propiedad intelectual del grupo. 
-De no cumplir, iniciar una denuncia por violación a los derechos de autor ante el Instituto Nacional de Propiedad Intelectual (INPI) de Córdoba. Allí deberán aportar pruebas del desarrollo del código y de la mala apropiación. 
-También correspondería realizar una denuncia penal por el delito de "apropiación indebida" tipificado en el artículo 162 del Código Penal Argentino, ya que se apropia de un bien ajeno en beneficio propio de forma ilegal. La pena de prisión es de 15 días a 6 años. 
-Por la vía civil, pueden iniciar una demanda por daños y perjuicios ante la Justicia por el lucro cesante que se generó y el perjuicio al grupo por la mala utilización de su propiedad intelectual. 
-En el ámbito del Colegio Profesional de Ciencias Informáticas de Córdoba, se puede solicitar una investigación e iniciar un Sumario Ético por la infracción a los deberes y códigos del ejercicio de la profesión. 
-El objetivo de estas acciones es proteger los derechos del grupo y detener el mal uso del código, pudiendo incluso llegar a responsabilizaciones penales en caso de no devolverlo. 
 
+Solicitar por escrito al integrante la devolución inmediata de todo el código y material desarrollado, dejando constancia de que es propiedad intelectual del grupo. 
+
+De no cumplir, iniciar una denuncia por violación a los derechos de autor ante el Instituto Nacional de Propiedad Intelectual (INPI) de Córdoba. Allí deberán aportar pruebas del desarrollo del código y de la mala 
+apropiación. 
+
+También correspondería realizar una denuncia penal por el delito de "apropiación indebida" tipificado en el artículo 162 del Código Penal Argentino, ya que se apropia de un bien ajeno en beneficio propio de forma ilegal. La pena de prisión es de 15 días a 6 años. 
+
+Por la vía civil, pueden iniciar una demanda por daños y perjuicios ante la Justicia por el lucro cesante que se generó y el perjuicio al grupo por la mala utilización de su propiedad intelectual. 
+
+En el ámbito del Colegio Profesional de Ciencias Informáticas de Córdoba, se puede solicitar una investigación e iniciar un Sumario Ético por la infracción a los deberes y códigos del ejercicio de la profesión. 
+
+El objetivo de estas acciones es proteger los derechos del grupo y detener el mal uso del código, pudiendo incluso llegar a responsabilizaciones penales en caso de no devolverlo. 
 
 ***
 
@@ -215,6 +278,33 @@ Si otro integrante del grupo reutiliza el código para fines personales a nivel 
 
 
 ## 10. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker.
+
+En caso de sufrir una alteración externa, el broker está respaldados por los siguientes instrumentos legales a nivel nacional:
+
+<b>Código Penal Argentino en sus artículos:</b>
+
+- <b>Artículo 157 bis:</b> Penaliza la divulgación de datos o informaciones sobre la vida privada de una persona sin su autorización, cuando ello ocasione un grave perjuicio a su reputación o dignidad.
+
+- <b>Artículo 159:</b> Penaliza la falsificación de documentos, incluyendo la alteración o supresión de datos en registros informáticos.
+
+- <b>Artículo 162:</b> Penaliza el acceso ilegítimo a datos informáticos, incluyendo la intrusión en sistemas informáticos para sustraer o modificar datos.
+
+<b>Ley de Habeas Data en sus artículos:</b>
+
+- <b>Artículo 1:</b> Garantiza el derecho de las personas a acceder, rectificar, suprimir y actualizar sus datos personales.
+
+- <b>Artículo 24:</b> Establece la obligación de las empresas de proteger los datos personales de sus clientes o empleados.
+
+- <b>Artículo 25:</b> Permite a las personas afectadas por la adulteración de su información presentar una acción de habeas data para que se rectifique o elimine la información incorrecta.
+
+<b>Ley 25.326 de Protección de Datos Personales en sus artículos:</b>
+
+- <b>Artículo 4:</b> Establece los principios de seguridad de la información que deben cumplir las empresas para proteger los datos personales.
+
+- <b>Artículo 16:</b> Regula la notificación a la Agencia de Acceso a la Información Pública sobre las violaciones de datos que puedan afectar los derechos de las personas.
+
+- <b>Artículo 25:</b> Reconoce el derecho de las personas a indemnización por daños y perjuicios en caso de vulneración de sus datos personales.
+
 
 ***
 
@@ -237,6 +327,34 @@ Convenios Bilaterales de Cooperación Judicial: Permiten canales de asistencia l
 Cuando los programadores de ARGBroker incurren en una negligencia, se recurre a un instrumento legal llamado contrato de servicio o acuerdo de nivel de servicio (SLA, por sus siglas en inglés). En este documento se establecen las responsabilidades y obligaciones tanto del proveedor como del cliente. Si la negligencia resulta en daños o pérdidas para el cliente, éste puede presentar una demanda contra ARGBroker para buscar la reparación correspondiente
 
 ## 13. Cómo ARGBroker debe implementar seguridad según la Ley de Protección de Datos Personales.
+
+La Ley 25.326 de Protección de Datos Personales establece una serie de principios y obligaciones que las empresas, como ARGBroker, deben cumplir para proteger los datos personales de sus clientes. Para ello, el broker debe implementar medidas de seguridad adecuadas que permitan garantizar la confidencialidad, integridad y disponibilidad de los datos.
+
+Vamos a dividir estas medidas en principios de seguridad y obligaciones de seguridad.
+
+<b>Principios de seguridad:</b>
+
+- <b>Adecuación:</b> Las medidas de seguridad deben ser adecuadas a la naturaleza de los datos, el contexto en el que se tratan y los riesgos potenciales.
+
+- <b>Propósito:</b> Las medidas de seguridad deben implementarse con un propósito específico y definido.
+
+- <b>Proporcionalidad:</b> Las medidas de seguridad deben ser proporcionales a los riesgos que se pretenden mitigar.
+
+- <b>Responsabilidad:</b> ARGBroker es responsable de la implementación y el mantenimiento de las medidas de seguridad.
+
+- <b>Prevención:</b> Las medidas de seguridad deben enfocarse en prevenir la ocurrencia de incidentes de seguridad.
+
+- <b>Protección por diseño:</b> Las medidas de seguridad deben integrarse en el diseño de los sistemas y procesos de tratamiento de datos.
+
+<b>Obligaciones de seguridad</b>
+
+- <b>Implementar medidas de seguridad técnicas y organizativas:</b> La organización debe implementar medidas de seguridad técnicas, como control de acceso, cifrado de datos y firewalls, y medidas organizativas, como capacitación del personal, políticas de seguridad y procedimientos de respuesta a incidentes.
+
+- <b>Adoptar medidas de seguridad para proteger los datos personales durante su transmisión:</b> ARGBroker debe implementar medidas de seguridad para proteger los datos personales durante su transmisión, como el uso de protocolos seguros (HTTPS) y la encriptación de datos.
+
+- <b>Garantizar la seguridad de los datos personales durante su almacenamiento:</b> ARGBroker debe implementar medidas de seguridad para proteger los datos personales durante su almacenamiento, como el control de acceso físico a los servidores, el uso de copias de seguridad y la eliminación segura de datos.
+
+- <b>Notificar a la Agencia de Acceso a la Información Pública sobre las violaciones de datos:</b> ARGBroker debe notificar a la Agencia de Acceso a la Información Pública sobre las violaciones de datos que puedan afectar los derechos de las personas.
 
 ***
 

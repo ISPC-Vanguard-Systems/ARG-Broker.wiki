@@ -50,7 +50,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 </details>
 
 <!-- TEXTO EN NEGRITA -->
-** Consigna 3 **
+** Explicacion de los Atributos  **
 
 <!-- DESPLEGABLE -->
 <details>

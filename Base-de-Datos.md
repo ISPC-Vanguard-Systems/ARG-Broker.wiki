@@ -30,15 +30,7 @@ determinó que una relación es uno a muchos, cuando se podría haber interpreta
 por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposición. <div align="left"> 
 </div>
 
-### El encabezado numero 3 de nuestra pagina
 
-<!-- LISTA DESORDENADA-->
-* elemento con listado simple
-* elemento con listado simple 2
-
-<!-- LISTA DESORDENADA -->
-1. elemento numerado
-2. elemento numerado 2
 
 <!-- DIVISOR -->
 ***

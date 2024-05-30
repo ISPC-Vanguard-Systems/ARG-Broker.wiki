@@ -1,5 +1,5 @@
 <!-- TITULO -->
-# Titulo de nuesta pagina de Wiki
+# Base de Datos
 
 <!-- SUBTITULO -->
 ## Subtitulo de pagina de Wiki

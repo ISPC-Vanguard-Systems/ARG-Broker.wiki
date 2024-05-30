@@ -37,7 +37,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-   <p> <summary> Consigna 1 </summary> </p>
+   <summary> Consigna 1 </summary> 
 </details>
 
 <!-- TEXTO EN NEGRITA -->

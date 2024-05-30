@@ -37,24 +37,24 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-  <p>Consigna 1</p>
+   <summary> Consigna 1 </summary>
 </details>
 
 <!-- TEXTO EN NEGRITA -->
-**Diagrama Entidad-Relacion**
+<p> **Diagrama Entidad-Relacion** </p>
 
 
 <!-- DESPLEGABLE -->
 <details>
-  <p> Consigna 2 </p>
+   <summary> Consigna 2  </summary>
 </details>
 
 <!-- TEXTO EN NEGRITA -->
-**Listado de Atributos Definidos Para Cada Entidad**
+** Consigna 3 **
 
 <!-- DESPLEGABLE -->
 <details>
-  <p> Explicacion de las Relaciones </p>
+  <summary> Listado de Atributos Definidos Para Cada Entidad </summary>
 </details>
 
 <!-- TEXTO EN NEGRITA -->
@@ -62,7 +62,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-  </p> Aplicadas las 3 formas </p>
+   <summary> Aplicadas las 3 formas </summary>
 </details>
 
 <!-- TEXTO EN NEGRITA -->
@@ -70,7 +70,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-  </p> Descripcion del Diagrama </p>
+   <summary> Descripcion del Diagrama </summary>
 </details>
 
 <!-- TEXTO EN NEGRITA -->

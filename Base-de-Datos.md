@@ -41,10 +41,10 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 </details>
 
 <!-- TEXTO EN NEGRITA -->
-**Texto en negrita**
+**Diagrama Entidad-Relacion**
 
-<!-- TEXTO CURSIVA -->
-_Texto en cursiva_
+
+
 
 <!-- TABLA -->
 

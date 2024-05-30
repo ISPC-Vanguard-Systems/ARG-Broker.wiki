@@ -41,8 +41,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 </details>
 
 <!-- TEXTO EN NEGRITA -->
-<p> Diagrama Entidad-Relacion </p>
-
+ Diagrama Entidad-Relacion 
 
 <!-- DESPLEGABLE -->
 <details>
@@ -54,27 +53,35 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-  <summary> Listado de Atributos Definidos Para Cada Entidad </summary>
+  <summary> Consigna 3  </summary>
 </details>
 
 <!-- TEXTO EN NEGRITA -->
-**Relaciones de Entidades**
+**Relaciones entre las Entidades Describir**
 
 <!-- DESPLEGABLE -->
 <details>
-   <summary> Aplicadas las 3 formas </summary>
+   <summary> Consigna 4 </summary>
 </details>
 
 <!-- TEXTO EN NEGRITA -->
-**Poner imagen**
+** Aplicadas las 3 formas de normalizacion Poner imagen**
 
 <!-- DESPLEGABLE -->
 <details>
-   <summary> Descripcion del Diagrama </summary>
+   <summary> Consigna 5 </summary>
 </details>
 
 <!-- TEXTO EN NEGRITA -->
-**Descripcion**
+**Imagen del Modelo Relacional con los PK y FK**
+
+<!-- DESPLEGABLE -->
+<details>
+   <summary> Consigna 6 </summary>
+</details>
+
+<!-- TEXTO EN NEGRITA -->
+**Descripcion del Diagrama**
 
 <!-- TABLA -->
 

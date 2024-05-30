@@ -37,8 +37,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-  <summary> <h4>Titulo del Desplegable</h4> </summary>
-  Contenido del desplegable
+  <summary> <h4>Consigna 1</h4> </summary>
 </details>
 
 <!-- TEXTO EN NEGRITA -->

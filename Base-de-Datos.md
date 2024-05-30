@@ -37,11 +37,11 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-   <summary> Consigna 1 </summary>
+   <p> <summary> Consigna 1 </summary> </p>
 </details>
 
 <!-- TEXTO EN NEGRITA -->
-<p> **Diagrama Entidad-Relacion** </p>
+<p> Diagrama Entidad-Relacion </p>
 
 
 <!-- DESPLEGABLE -->

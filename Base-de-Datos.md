@@ -37,7 +37,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-  <p>Consigna 1</h4> <p>
+  <p>Consigna 1</p>
 </details>
 
 <!-- TEXTO EN NEGRITA -->
@@ -46,7 +46,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-  <summary> <h4>Consigna 2</h4> </summary>
+  <p> Consigna 2 </p>
 </details>
 
 <!-- TEXTO EN NEGRITA -->
@@ -54,7 +54,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-  <summary> <h4>Explicacion de las Relaciones</h4> </summary>
+  <p> Explicacion de las Relaciones </p>
 </details>
 
 <!-- TEXTO EN NEGRITA -->
@@ -62,7 +62,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-  <summary> <h4>Aplicadas las 3 formas</h4> </summary>
+  </p> Aplicadas las 3 formas </p>
 </details>
 
 <!-- TEXTO EN NEGRITA -->
@@ -70,7 +70,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-  <summary> <h4>Descripcion del Diagrama</h4> </summary>
+  </p> Descripcion del Diagrama </p>
 </details>
 
 <!-- TEXTO EN NEGRITA -->

@@ -41,7 +41,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 </details>
 
 <!-- TEXTO EN NEGRITA -->
- Diagrama Entidad-Relacion 
+**Diagrama Entidad-Relacion** 
 
 <!-- DESPLEGABLE -->
 <details>
@@ -49,7 +49,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 </details>
 
 <!-- TEXTO EN NEGRITA -->
-** Explicacion de los Atributos  **
+**Explicacion de los Atributos**
 
 <!-- DESPLEGABLE -->
 <details>
@@ -65,7 +65,7 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 </details>
 
 <!-- TEXTO EN NEGRITA -->
-** Aplicadas las 3 formas de normalizacion Poner imagen**
+**Aplicadas las 3 formas de normalizacion Poner imagen**
 
 <!-- DESPLEGABLE -->
 <details>

@@ -2,7 +2,7 @@
 # Base de Datos
 
 <!-- SUBTITULO -->
-## Subtitulo de pagina de Wiki
+## Base de Datos
 
 ### El encabezado numero 3 de nuestra pagina
 

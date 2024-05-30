@@ -44,7 +44,37 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 **Diagrama Entidad-Relacion**
 
 
+<!-- DESPLEGABLE -->
+<details>
+  <summary> <h4>Consigna 2</h4> </summary>
+</details>
 
+<!-- TEXTO EN NEGRITA -->
+**Listado de Atributos Definidos Para Cada Entidad**
+
+<!-- DESPLEGABLE -->
+<details>
+  <summary> <h4>Explicacion de las Relaciones</h4> </summary>
+</details>
+
+<!-- TEXTO EN NEGRITA -->
+**Relaciones de Entidades**
+
+<!-- DESPLEGABLE -->
+<details>
+  <summary> <h4>Aplicadas las 3 formas</h4> </summary>
+</details>
+
+<!-- TEXTO EN NEGRITA -->
+**Poner imagen**
+
+<!-- DESPLEGABLE -->
+<details>
+  <summary> <h4>Descripcion del Diagrama</h4> </summary>
+</details>
+
+<!-- TEXTO EN NEGRITA -->
+**Descripcion**
 
 <!-- TABLA -->
 

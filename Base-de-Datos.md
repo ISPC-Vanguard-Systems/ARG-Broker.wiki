@@ -3,21 +3,32 @@
 
 <!-- SUBTITULO -->
 ## Base de Datos Consignas
-*1. Identificar las entidades principales del sistema.
+*1. Identificar las entidades principales del sistema. <div align="left"> 
+</div>
+
 *2. Definir los atributos para cada entidad, considerando los datos necesarios para
-cumplir con las funcionalidades especificadas.
-*3. Establecer las relaciones entre las entidades identificadas.
+cumplir con las funcionalidades especificadas. <div align="left"> 
+</div>
+
+*3. Establecer las relaciones entre las entidades identificadas. <div align="left"> 
+</div>
+
 *4. Aplicar el proceso de normalización a las entidades y sus atributos para eliminar
 redundancias y dependencias funcionales. Se debe alcanzar la Tercera Forma
-Normal (3FN).
+Normal (3FN). <div align="left"> 
+</div>
+
 *5. Crear el modelo relacional resultante de la normalización, representando las entidades
 como tablas con sus respectivos atributos y relaciones. Definir las claves primarias y
-foráneas necesarias para establecer las relaciones entre las tablas.
+foráneas necesarias para establecer las relaciones entre las tablas. <div align="left"> 
+</div>
+
 *6. Documentar el diseño de la base de datos, incluyendo una pequeña descripción de
 cada tabla. Y las aclaraciones que creas necesarias en cada una de ellas. Por
 ejemplo si se realizó una suposición de algo que no estaba en el enunciado y eso
 determinó que una relación es uno a muchos, cuando se podría haber interpretado
-por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposición.
+por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposición. <div align="left"> 
+</div>
 
 ### El encabezado numero 3 de nuestra pagina
 

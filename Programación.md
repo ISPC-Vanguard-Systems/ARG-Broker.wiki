@@ -1,4 +1,4 @@
-## Programación - ISPC VANGUAR SYSTEM
+## Programación - ISPC VANGUARD SYSTEM
 Basándose en los _requerimientos funcionales del proyecto_ **ARGBroker Demo**, se solicita:
 1. Identificar las clases del sistema, atributos y métodos.
 

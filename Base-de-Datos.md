@@ -37,11 +37,13 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 <!-- DESPLEGABLE -->
 <details>
-   <summary> Consigna 1 </summary> 
+   <summary>
+       <!-- TEXTO EN NEGRITA -->
+       # **Diagrama Entidad-Relacion** 
+   </summary> 
+![Vanguard _ Diagrama E-R _ Proyecto integrador](https://github.com/ISPC-Vanguard-Systems/ARG-Broker/assets/108308481/4b8c3cc6-8373-4506-bc4c-82fe0f67acd9)
 </details>
 
-<!-- TEXTO EN NEGRITA -->
-**Diagrama Entidad-Relacion** 
 
 <!-- DESPLEGABLE -->
 <details>

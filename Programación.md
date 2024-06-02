@@ -210,10 +210,10 @@ getNombre()
 equipo.
 
 ## Nomenclatura:
-* Clases: Nombres en mayúscula inicial y concatenación de palabras con mayúscula inicial (CamelCase).
-* Atributos: Nombres en minúscula inicial, usando camelCase.
-* Métodos: Nombres en minúscula inicial, usando camelCase.
-* Constantes: Nombres en mayúscula con guiones bajos para separar palabras.
+* **Clases**: Nombres en mayúscula inicial y concatenación de palabras con mayúscula inicial (CamelCase).
+* **Atributos**: Nombres en minúscula inicial, usando camelCase.
+* **Métodos**: Nombres en minúscula inicial, usando camelCase.
+* **Constantes**: Nombres en mayúscula con guiones bajos para separar palabras.
 
 3. Identificar las relaciones entre clases.
 

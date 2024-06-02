@@ -2,6 +2,9 @@
 Basándose en los _requerimientos funcionales del proyecto_ **ARGBroker Demo**, se solicita:
 1. Identificar las clases del sistema, atributos y métodos.
 ### Clases, Atributos y Métodos Identificados:
+
+***
+
 ### Clase Usuario
 
 **Atributos**:
@@ -19,6 +22,114 @@ miPortfolio: Portfolio
 getNombre(nombre: String): void
 
 obtenerPortfolio()
+
+### Clase Portfolio
+
+**Atributos**:
+
+totalInvertido: int
+
+saldoCuenta: int
+
+numeroAccionesCompradas: int
+
+valorComprometido: int
+
+ganancia: int
+
+perdida: int
+
+moneda: Moneda
+
+acciones: array[Accion]
+
+**Métodos**:
+
+getTotalInvertido()
+
+getSaldoCuenta()
+
+getNumeroAccionesCompradas()
+
+getValorComprometido()
+
+getGanancia()
+
+getPerdida()
+
+getMoneda()
+
+calcularTotalInvertido()
+
+calcularSaldoCuenta()
+
+calcularNumeroAccionesCompradas()
+
+calcularGanancia()
+
+calcularPerdida()
+
+conocerMoneda()
+
+conocerAccion()
+
+### Clase Accion
+
+**Atributos**:
+
+totalInvertido: int
+
+ultimaOperacion: int
+
+variacionDiaria: int
+
+cantidadCompradaDiaria: int
+
+precioaActualVenta: int
+
+precioActualCompra: int
+
+precioApertura: int
+
+precioMinimoDiario: int
+
+precioMaximoDelDia: int
+
+ultimoCierre: int
+
+montoTotalOperado: int
+
+operacion: Operacion
+
+empresa: Empresa
+
+**Métodos**:
+
+getUltimaOperacion()
+
+getCantidadCompradaDiaria()
+
+getVariacionDiaria()
+
+getPrecioActualVenta()
+
+getPrecioActualCompra()
+
+getPrecioApertura()
+
+getPrecioMinimoDelDia()
+
+getPrecioMaximoDelDia()
+
+getUltimoCierre()
+
+calcularVariacionDiaria()
+
+calcularMontoTotalOperado()
+
+conocerOperacion()
+
+conocerEmpresa()
 
 2. Nombrar las clases, atributos y métodos en base a la nomenclatura acordada con el
 equipo.

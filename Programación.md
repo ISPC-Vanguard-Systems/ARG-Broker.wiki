@@ -10,6 +10,8 @@ equipo.
 4. Realizar el diagrama de clases mediante herramientas como draw.io, lucidchart,
 creately, miro u otro.
 
+![Diagrama de clases](https://github.com/ISPC-Vanguard-Systems/ARG-Broker/blob/main/media/diagramaDeClases.jpg)
+
 5. Documentar el diseño especificando:
 a. Un título significativo. Debe reflejar el propósito del sistema.
 b. Una breve descripción que explique el contexto, objetivo y alcance del

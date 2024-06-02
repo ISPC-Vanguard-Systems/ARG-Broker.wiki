@@ -1,6 +1,24 @@
 ## Programación - ISPC VANGUARD SYSTEM
 Basándose en los _requerimientos funcionales del proyecto_ **ARGBroker Demo**, se solicita:
 1. Identificar las clases del sistema, atributos y métodos.
+### Clases, Atributos y Métodos Identificados:
+### Clase Usuario
+
+**Atributos**:
+
+nombre: String
+
+apellido: String
+
+email: String
+
+miPortfolio: Portfolio
+
+**Métodos**:
+
+getNombre(nombre: String): void
+
+obtenerPortfolio()
 
 2. Nombrar las clases, atributos y métodos en base a la nomenclatura acordada con el
 equipo.

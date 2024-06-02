@@ -131,6 +131,80 @@ conocerOperacion()
 
 conocerEmpresa()
 
+### Clase Moneda
+
+**Atributos**:
+
+nombre: String
+
+descripcion: String
+
+paisEnQueOpera: Pais
+
+**Métodos**:
+
+getNombre()
+
+conocerPais()
+
+### Clase Pais
+
+**Atributos**:
+
+nombre: String
+
+descripcion: String
+
+**Métodos**:
+
+getNombre()
+
+### Clase Empresa
+
+**Atributos**:
+
+nombre: String
+
+descripcion: String
+
+symbol: String
+
+pais: Country
+
+direccion: String
+
+**Métodos**:
+
+getNombre()
+
+getSimbolo()
+
+conocerPais()
+
+### Clase Broker
+
+**Atributos**:
+
+nombre: String
+
+comision: int
+
+**Métodos**:
+
+calcularComision()
+
+### Clase Operacion
+
+**Atributos**:
+
+nombre: String
+
+descripcion: String
+
+**Métodos**:
+
+getNombre()
+
 2. Nombrar las clases, atributos y métodos en base a la nomenclatura acordada con el
 equipo.
 

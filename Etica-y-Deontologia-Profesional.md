@@ -116,14 +116,6 @@ En la ciudad de Córdoba Capital, Provincia de Córdoba, a los 25 días del mes 
 ***
 
 ## 2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
-
-<b>LEY 7642/87 </b>
- 
-<b>Artículo 1 </b>
-
-En todo el territorio de la Provincia de Córdoba queda sujeto a lo que prescribe la presente ley y a las disposiciones reglamentarias que se dicten, el ejercicio de las profesiones en Ciencias informáticas. A tal fin es obligatoria la inscripción de la matrícula que le otorgue el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba. 
-  
-<b>Artículo 2 </b>
  
 Solo podrán ejercer las profesiones a que se refiere el artículo anterior: 
   
@@ -132,16 +124,9 @@ Solo podrán ejercer las profesiones a que se refiere el artículo anterior:
 * Personas que posean títulos oficiales reconocidos a nivel nacional o provincial en carreras de Ciencias informáticas de nivel terciario como mínimo, con habilitación profesional comprendida entre los conocimientos enumerados en el Artículo 10, incisos 1,2 y 3 como mínimo. Dichos títulos son aquellos que se alcanzan con tres (3) o más años lectivos de estudio.
 * Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo, y que demuestren fehacientemente pertenecer o haber pertenecido durante el ultimo aiio a otro Consejo Profesional en Ciencias informáticas def pafs, siempre que cumplan con las condiciones exigidas en el Artículo 3, incisos 1 al 4 de esta Ley. 
 * Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo y par (mica vez, que acrediten fehacientemente en el artículo siguiente.
- 
-<b>Artículo 30</b>
- 
-Regirán el Consejo las siguientes autoridades: 
-  
-* La Asamblea de los matriculados. 
-* El Consejo Directivo. 
-* Un Revisor de Cuentas, el Tribunal Arbitral y de Disciplina y el Consejo Académico Asesor. 
 
 Para ejercer la profesión de sistemas o informática a nivel provincial, los profesionales deben matricularse ante el Consejo Profesional de Ciencias Informáticas. 
+
 Los requisitos son: 
 
 * Poseer título universitario habilitante en alguna de las especialidades afines a las TIC, como Analista de Sistemas, Ingeniería en Sistemas, Ingeniería Informática, etc. El título debe estar reconocido por el Ministerio de Educación de la Nación. 
@@ -208,8 +193,6 @@ Los pasos que debe seguir ARGBroker para formar parte del Registro Nacional de S
 TÍTULO X: EJERCICIO ILEGAL DE LA PROFESIÓN 
 
 <b>Artículo 36 </b>
-
-Se comunicará al como autor del ejercicio de la profesión comprendida en el Art. 1 de la Ley Nro. 7.642, sin estar inscripta en el Conseja Profesional con la correspondiente matrícula o quien indebidamente cualquiera de los títulos de las profesiones reglamentadas en la mencionada Ley, que se labrará un sumario prevenciones tendiente a calificar la conducta del encartado a fin de que pueda ejercer su derecho a defensa, explicándole los motivos del misma. Se aplicarán en tal case las Art. 66 y 67 de la Ley Nra. 7.642 en cuanto al procedimiento. Luego de cumplimentado tal extremo, el Consejo Directivo dictará el acto administrativo correspondiente, aplicando o no las multas pertinentes. Supletoriamente se regirá por las disposiciones de la Ley Nro. 6.658, reformada por la Ley Nro. 7.642.
 
 Si un profesional no realiza el trámite de matriculación en el Colegio Profesional correspondiente de la provincia de Córdoba para ejercer su profesión, puede incurrir en las siguientes sanciones: 
 

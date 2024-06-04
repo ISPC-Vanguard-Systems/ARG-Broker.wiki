@@ -203,6 +203,14 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 | nombre                | UNQ   | Nombre de la comisión                             |
 | porcentaje_aplicable  |       | Porcentaje de la comisión aplicable               |
 
+**Acciones_por_Inversores**
+
+| Nombre                | Tipo  | Explicación                                       |
+|-----------------------|-------|---------------------------------------------------|
+| id_inversor           | PK    | Identificador único del inversor                  |
+| id_accion             | UNQ   | Identificador único de la acción                  |
+| cantidad_acciones     |       | Cantidad de una acción por inversor               |
+
 </div>
 
 </details>

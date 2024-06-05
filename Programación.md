@@ -20,12 +20,12 @@ Estas son las Clases, Atributos y Métodos Identificados:
 
 | Portafolio|
 |-------|
-| totalInvertido: int|
-| saldoCuenta: int|
+| totalInvertido: float|
+| saldoCuenta: float|
 | numeroAccionesCompradas: int|
-| valorComprometido: int|
-| ganancia: int|
-| perdida: int|
+| valorComprometido: float|
+| ganancia: float|
+| perdida: float|
 | moneda: Moneda|
 | acciones: array[Accion]|
 |<hr>|
@@ -49,16 +49,16 @@ Estas son las Clases, Atributos y Métodos Identificados:
 
 | Accion|
 |-------|
-| ultimaOperacion: int|
-| variacionDiaria: int|
+| ultimaOperacion: float|
+| variacionDiaria: float|
 | cantidadCompradaDiaria: int|
-| precioaActualVenta: int|
-| precioActualCompra: int|
-| precioApertura: int|
-| precioMinimoDelDia: int|
-| precioMaximoDelDia: int|
-| ultimoCierre: int|
-| montoTotalOperado: int|
+| precioaActualVenta: float|
+| precioActualCompra: float|
+| precioApertura: float|
+| precioMinimoDelDia: float|
+| precioMaximoDelDia: float|
+| ultimoCierre: float|
+| montoTotalOperado: float|
 | operacion: Operacion|
 | empresa: Empresa|
 |<hr>|
@@ -84,7 +84,7 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | descripcion: string|
 | paisEnQueOpera: Pais|
 |<hr>|
-| getNombre()|
+| getNombre(nombre: String): void|
 | conocerPais()|
 
 **Clase Pais**
@@ -106,7 +106,7 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | pais: Country|
 | direccion: string|
 |<hr>|
-| getNombre()|
+| getNombre(nombre: String): void|
 | getSimbolo()|
 | conocerPais()|
 
@@ -115,7 +115,7 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | Broker |
 |-------|
 | nombre: string|
-| comision: int|
+| comision: float|
 |<hr>|
 | calcularComision()|
 
@@ -126,7 +126,7 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | nombre: string|
 | descripcion: string|
 |<hr>|
-| getNombre()|
+| getNombre(nombre: String): void|
 
 ***
 2. Nombrar las clases, atributos y métodos en base a la nomenclatura acordada con el
@@ -152,7 +152,7 @@ La Nomeclatura que se decidio utilizar con el equipo de trabajo es la siguiente:
 ***
 4. Realizar el diagrama de clases mediante herramientas como draw.io, lucidchart, creately, miro u otro.
 
-![Diagrama ARGBroker](https://github.com/ISPC-Vanguard-Systems/ARG-Broker/assets/66336817/a3b8a76c-83fd-4c1b-b25b-5b3c508a5a33)
+![Diagrama ARGBroker](https://github.com/ISPC-Vanguard-Systems/ARG-Broker/assets/66336817/73536dd4-eaac-4980-91b0-b6a8011803ff)
 
 
 ***

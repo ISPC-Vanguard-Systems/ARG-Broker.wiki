@@ -365,5 +365,7 @@ Para respaldar jurídicamente, ARGBroker debe asegurarse de cumplir con las regu
 
 Además, ARGBroker debe tener establecido un aviso de privacidad claro que informe al usuario sobre cómo se utilizan sus datos personales, cuáles son los derechos que tiene sobre ellos y cómo ejercerlos. En caso de una denuncia por divulgación indebida, ARGBroker deberá demostrar que ha tomado todas las medidas razonables para prevenir dicha divulgación no autorizada o ilegal.
 
+En conclusión si un usuario denuncia a ARGBroker por divulgación de sus datos personales ARGBroker debe asegurarse de cumplir con la ley 25.326 (en todos los aspectos de la recolección, tratamiento y protección de datos personales segun la ley establecida) Por lo que entra también obtener y documentar el consentimiento adecuado, implementar las medidas de seguridad necesarias como también los derechos de los usuarios y que ARGBroker este preparado para gestionar incidentes de seguridad de manera eficiente.
+
 
 

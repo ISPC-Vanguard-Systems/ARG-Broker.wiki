@@ -1,7 +1,6 @@
-<!-- TITULO -->
-# Base de Datos ISPC VANGUARD SYSTEMS
+<h2 align='center' >🚀 Base de Datos - ISPC VANGUARD SYSTEM</h3>
 
-## Diagrama Entidad-Relacion
+### 📍 Diagrama Entidad-Relacion
 ![Diagrama Entidad-Relacion](https://github.com/ISPC-Vanguard-Systems/ARG-Broker/blob/main/media/Vanguard%20_%20Diagrama%20E-R%20_%20Proyecto%20integrador.png?raw=true)
 
 <!-- SUBTITULO -->
@@ -12,7 +11,7 @@
 <details>
    <summary> Identificación de Entidades </summary>
 
-### Principales
+### 📍 Principales
 - **Tipos_Documentos**: Tabla que registra los tipos de documentos de identificación que se manejan en el sistema.
 - **Inversores**: Tabla que registra a los usuarios o inversores de la aplicación.
 - **Cuentas**: Tabla que registra las cuentas del inversor.
@@ -23,7 +22,7 @@
 - **Transacciones**: Tabla que registra todas las transacciones realizadas.
 - **Monedas**: Tabla que registra las monedas en las que puede operar el inversor.
 - **Comisiones**: Tabla que registra las comisiones del Broker.
-### Otras
+### 📍 Otras
 - **Saldos_por_Cuentas**: Tabla que registra los saldos de cada cuenta por cada moneda.
 - **Detalles_Acciones**: Tabla que registra los detalles diarios de cada acción.
 - **Precios_por_Acciones**: Tabla que registra los precios de compra y venta actuales de cada acción en tiempo real.
@@ -32,8 +31,7 @@
 
 </details>
 
-- Definir los atributos para cada entidad, considerando los datos necesarios para
-cumplir con las funcionalidades especificadas.
+### 📍 Definir los atributos para cada entidad, considerando los datos necesarios para cumplir con las funcionalidades especificadas.
 
 
 <!-- NUEVO DESPLEGABLE -->
@@ -42,7 +40,7 @@ cumplir con las funcionalidades especificadas.
 
 <div align="center" padding="3px" warp="warp">
 
-### Atributos por tabla
+### 📍 Atributos por tabla
 
 **Tipos_Documentos**
 
@@ -181,14 +179,14 @@ cumplir con las funcionalidades especificadas.
 
 </details>
 
-- Establecer las relaciones entre las entidades identificadas. 
+### 📍 Establecer las relaciones entre las entidades identificadas. 
 
 
 <!-- DESPLEGABLE -->
 <details>
    <summary> Identificación de Relaciones</summary>
 
-### Relaciones
+### 📍 Relaciones
 - **Tipos_Documentos - Inversores (1:N)** Un tipo de documento puede estar asociado a múltiples inversores, pero un inversor sólo puede tener un tipo de documento.
 - **Inversores - Cuentas (1:N)** Un inversor puede tener múltiples cuentas, pero cada cuenta sólo puede pertenecer a un inversor.
 - **Cuentas - Saldos_por_Cuentas (1:N)** Una cuenta puede tener múltiples registros de saldos por moneda, pero cada registro de saldo está asociado únicamente a una cuenta y una moneda específica.

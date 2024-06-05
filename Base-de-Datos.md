@@ -5,7 +5,7 @@
 
 <!-- SUBTITULO -->
 ## Consignas propuestas para Base de Datos
-- Identificar las entidades principales del sistema.
+### 📍 Identificar las entidades principales del sistema.
 
 <!-- DESPLEGABLE -->
 <details>

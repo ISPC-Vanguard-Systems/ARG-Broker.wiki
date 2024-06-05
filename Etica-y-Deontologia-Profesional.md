@@ -1,6 +1,6 @@
-# Actividades Ética
+<h2 align='center' >🚀 Ética y Deontología Profesional - ISPC VANGUARD SYSTEM</h3>
 
-## 1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con qué cláusulas.
+### 📍 Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con qué cláusulas.
 
 Este grupo se conforma como instrumento legal, como una Empresa, bajo la razón social ARGBroker S.A (Sociedad Anónima), como una empresa que brindará el servicio de compra/venta de acciones de empresas alojadas en la Bolsa de Valores de Buenos Aires MERVAL. Está conformada por ocho socios, los cuales se desempeñan en diferentes actividades dentro de la misma, y a los cuales se les ha asignado un área específica, del cual se encuentran a cargo, y responden ante la sociedad de forma solidaria. 
 
@@ -115,7 +115,7 @@ En la ciudad de Córdoba Capital, Provincia de Córdoba, a los 25 días del mes 
 
 ***
 
-## 2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
+### 📍 Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
  
 Solo podrán ejercer las profesiones a que se refiere el artículo anterior: 
   
@@ -138,7 +138,7 @@ Los requisitos son:
 
 ***
 
-## 3. Describir qué requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente.
+### 📍 Describir qué requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente.
 
 Los requerimientos que deben cumplir el código programado y las bases de datos, según la legislación vigente, se refieren a los criterios y normas establecidos por la ley para garantizar la seguridad, privacidad y protección de los datos.
 
@@ -153,8 +153,7 @@ Adicionalmente, es fundamental respetar la legislación vigente en materia de ci
 En resumen, tanto el código programado como las bases de datos deben cumplir con los requerimientos establecidos por la legislación vigente en relación a protección de datos personales, propiedad intelectual y ciberseguridad. Estos requisitos buscan garantizar una adecuada gestión y protección de la información en línea con las normas legales existentes.
 Si el código es replicado, la ley de propiedad intelectual puede salvaguardar a ARGBroker mediante diversas medidas. En primer lugar, ARGBroker puede registrar el código como una obra protegida por derechos de autor, lo cual le otorga la exclusividad sobre su reproducción y distribución. Además, la empresa puede implementar medidas de seguridad para proteger su código, como el cifrado o la inserción de marcas de agua digitales.
 
-
-## 4. Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de software.
+### 📍 Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de software.
 Los pasos que debe seguir ARGBroker para formar parte del Registro Nacional de Software son los siguiente:
 
 - <b>Consultar los requisitos:</b> este paso inicial es crucial para garantizar que el software cumple con los criterios establecidos por la Dirección Nacional del Derecho de Autor (DNDA) para su registro.
@@ -186,7 +185,7 @@ Los pasos que debe seguir ARGBroker para formar parte del Registro Nacional de S
 
 ***
 
-## 5. Si un integrante del grupo no realiza el trámite de matriculación, qué pena le corresponde a nivel provincial.
+### 📍 Si un integrante del grupo no realiza el trámite de matriculación, qué pena le corresponde a nivel provincial.
 
 <b>LEY 7642</b> 
 
@@ -202,17 +201,15 @@ Si un profesional no realiza el trámite de matriculación en el Colegio Profesi
 * Inhabilitación: De 1 a 3 años. Para quienes hayan sido sancionados con anterioridad con suspensión y vuelvan a incurrir en faltas. 
 * Inhabilidad permanente: Suprime definitivamente la matrícula y la posibilidad de ejercer. Sólo se aplica en casos muy graves que atenten contra los deberes éticos. 
 
-
 ***
 
-## 6. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar a ARGBroker.
+### 📍 Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar a ARGBroker.
 
 En caso de que se descubra una replicación ilícita del código, ARGBroker puede emprender acciones legales para hacer valer sus derechos. Esto implica presentar una demanda por infracción de derechos de autor contra los responsables y solicitar indemnización por los daños provocados. También se pueden solicitar medidas cautelares para detener la replicación y evitar un mayor perjuicio a ARGBroker.
 
  Es importante destacar que la ley de propiedad intelectual también protege otros aspectos relacionados con el software, como las patentes o los diseños industriales. Por lo tanto, si ARGBroker ha desarrollado alguna innovación técnica única en su código, podría considerar solicitar una patente para salvaguardarla.
 
-
-## 7. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían actuar los demás.
+### 📍 Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían actuar los demás.
 
 Ante esta situación los pasos a seguir son:
 
@@ -236,7 +233,7 @@ Ante esta situación los pasos a seguir son:
 
 ***
 
-## 8. Si un integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
+### 📍 Si un integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
 
 Ante la situación de que un integrante del grupo reutilice código desarrollado para un proyecto en común con fines personales sin autorización, desde el punto de vista legal los pasos a seguir serían: 
 
@@ -255,12 +252,12 @@ El objetivo de estas acciones es proteger los derechos del grupo y detener el ma
 
 ***
 
-## 9. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a ARGBroker.
+### 📍 Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a ARGBroker.
 
 Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, ARGBroker estaría respaldado por un instrumento legal llamado acuerdo de propiedad intelectual. Este acuerdo protege los derechos de autor y establece las condiciones bajo las cuales se puede utilizar el código desarrollado por ARGBroker. Si se descubre que algún miembro del grupo ha infringido este acuerdo al reutilizar el código sin permiso para beneficio personal fuera del ámbito acordado, ARGBroker podría tomar medidas legales para proteger sus derechos y reclamar daños y perjuicios si corresponde. Este instrumento legal garantiza que la propiedad intelectual de ARGBroker esté debidamente protegida y respetada en caso de mal uso o infracción por parte de los integrantes del grupo.
 
 
-## 10. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker.
+### 📍 Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker.
 
 En caso de sufrir una alteración externa, el broker está respaldados por los siguientes instrumentos legales a nivel nacional:
 
@@ -291,7 +288,7 @@ En caso de sufrir una alteración externa, el broker está respaldados por los s
 
 ***
 
-## 11. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a ARGBroker.
+### 📍 Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a ARGBroker.
 
 Si los datos de la base de datos de ARGBroker fueran adulterados de manera externa desde el extranjero, algunos de los instrumentos legales internacionales que respaldarían las acciones legales de la empresa son: 
 * Convenio de Berna para la Protección de Obras Literarias y Artísticas: Respalda los derechos de autor sobre bases de datos, clasificando a estas como obras derivadas. Protege frente a copias no autorizadas. 
@@ -305,11 +302,11 @@ Convenios Bilaterales de Cooperación Judicial: Permiten canales de asistencia l
 
 ***
 
-## 12. Cuando los programadores de ARGBroker incurren en una negligencia, a que instrumento legal se acude y quien.
+### 📍 Cuando los programadores de ARGBroker incurren en una negligencia, a que instrumento legal se acude y quien.
 
 Cuando los programadores de ARGBroker incurren en una negligencia, se recurre a un instrumento legal llamado contrato de servicio o acuerdo de nivel de servicio (SLA, por sus siglas en inglés). En este documento se establecen las responsabilidades y obligaciones tanto del proveedor como del cliente. Si la negligencia resulta en daños o pérdidas para el cliente, éste puede presentar una demanda contra ARGBroker para buscar la reparación correspondiente
 
-## 13. Cómo ARGBroker debe implementar seguridad según la Ley de Protección de Datos Personales.
+### 📍 Cómo ARGBroker debe implementar seguridad según la Ley de Protección de Datos Personales.
 
 La Ley 25.326 de Protección de Datos Personales establece una serie de principios y obligaciones que las empresas, como ARGBroker, deben cumplir para proteger los datos personales de sus clientes. Para ello, el broker debe implementar medidas de seguridad adecuadas que permitan garantizar la confidencialidad, integridad y disponibilidad de los datos.
 
@@ -341,7 +338,7 @@ Vamos a dividir estas medidas en principios de seguridad y obligaciones de segur
 
 ***
 
-## 14. Si el cliente decide reemplazar a ARGBroker por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
+### 📍 Si el cliente decide reemplazar a ARGBroker por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
 
 Ante la situación de que un cliente decida reemplazar a ARGBroker como su proveedor por otro competidor, desde el punto de vista ético se aconseja:
  
@@ -358,7 +355,7 @@ El objetivo es concluir el vínculo contractual de la mejor manera, preservando 
 
 ***
 
-## 15. Si un usuario denuncia a ARGBroker por divulgación de sus datos personales, a que legislación recurrió el mismo y como ARGBroker puede respaldarse jurídicamente.
+### 📍 Si un usuario denuncia a ARGBroker por divulgación de sus datos personales, a que legislación recurrió el mismo y como ARGBroker puede respaldarse jurídicamente.
 
 Si un usuario denuncia a ARGBroker por divulgación de sus datos personales, el mismo puede recurrir a la legislación de protección de datos y privacidad vigente en su jurisdicción. 
 Para respaldar jurídicamente, ARGBroker debe asegurarse de cumplir con las regulaciones aplicables y contar con políticas y procedimientos adecuados para proteger los datos personales. Es importante que tenga consentimiento informado y válido del usuario para recopilar, procesar y divulgar sus datos personales. Debe garantizar la confidencialidad y seguridad adecuada al manejar esta información.

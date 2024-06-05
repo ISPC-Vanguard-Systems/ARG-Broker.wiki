@@ -1,26 +1,12 @@
 <!-- TITULO -->
-# Base de Datos ISPC VANGUAR SYSTEM
+# Base de Datos ISPC VANGUARD SYSTEMS
 
 ## Diagrama Entidad-Relacion
 ![Diagrama Entidad-Relacion](https://github.com/ISPC-Vanguard-Systems/ARG-Broker/blob/main/media/Vanguard%20_%20Diagrama%20E-R%20_%20Proyecto%20integrador.png?raw=true)
 
 <!-- SUBTITULO -->
-## Base de Datos Consignas
-1. Identificar las entidades principales del sistema.
-2. Definir los atributos para cada entidad, considerando los datos necesarios para
-cumplir con las funcionalidades especificadas.
-3. Establecer las relaciones entre las entidades identificadas. 
-4. Aplicar el proceso de normalización a las entidades y sus atributos para eliminar
-redundancias y dependencias funcionales. Se debe alcanzar la Tercera Forma
-Normal (3FN).
-5. Crear el modelo relacional resultante de la normalización, representando las entidades
-como tablas con sus respectivos atributos y relaciones. Definir las claves primarias y
-foráneas necesarias para establecer las relaciones entre las tablas.
-6. Documentar el diseño de la base de datos, incluyendo una pequeña descripción de
-cada tabla. Y las aclaraciones que creas necesarias en cada una de ellas. Por
-ejemplo si se realizó una suposición de algo que no estaba en el enunciado y eso
-determinó que una relación es uno a muchos, cuando se podría haber interpretado
-por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposición.
+## Consignas propuestas para Base de Datos
+- Identificar las entidades principales del sistema.
 
 <!-- DESPLEGABLE -->
 <details>
@@ -46,29 +32,9 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 
 </details>
 
-<!-- DESPLEGABLE -->
-<details>
-   <summary> Identificación de Relaciones</summary>
+- Definir los atributos para cada entidad, considerando los datos necesarios para
+cumplir con las funcionalidades especificadas.
 
-### Relaciones
-- **Tipos_Documentos - Inversores (1:N)** Un tipo de documento puede estar asociado a múltiples inversores, pero un inversor sólo puede tener un tipo de documento.
-- **Inversores - Cuentas (1:N)** Un inversor puede tener múltiples cuentas, pero cada cuenta sólo puede pertenecer a un inversor.
-- **Cuentas - Saldos_por_Cuentas (1:N)** Una cuenta puede tener múltiples registros de saldos por moneda, pero cada registro de saldo está asociado únicamente a una cuenta y una moneda específica.
-- **Tipos_Inversores - Inversores (1:N)** Un tipo de inversor puede aplicar a múltiples inversores, pero un inversor sólo puede pertenecer a un tipo de inversor.
-- **Acciones - Detalles_Acciones (1:N)** Una acción puede tener múltiples registros de detalles diarios, pero cada detalle diario está asociado únicamente a una acción y una fecha específica.
-- **Acciones - Precios_por_Acciones (1:N)** Una acción puede tener múltiples registros de precios por fecha y hora, pero cada precio está asociado únicamente a una acción y un momento específico.
-- **Tipos_Cuentas - Cuentas (1:N)** Un tipo de cuenta puede aplicar a múltiples cuentas, pero cada cuenta sólo puede ser de un tipo de cuenta.
-- **Tipos_Transacciones - Transacciones (1:N)** Un tipo de transacción puede estar asociado a múltiples transacciones, pero cada transacción sólo puede ser de un tipo de transacción.
-- **Cuentas - Transacciones (1:N)** Una cuenta puede tener múltiples transacciones, pero cada transacción está asociada únicamente a una cuenta.
-- **Monedas - Transacciones (1:N)** Una moneda puede estar involucrada en múltiples transacciones, pero cada transacción sólo se realiza en una moneda específica.
-- **Acciones - Transacciones (1:N)** Una acción puede estar involucrada en múltiples transacciones (compras/ventas), pero cada transacción, si aplica, sólo está asociada a una acción específica.
-- **Comisiones - Transacciones (1:N)** Una comisión puede aplicarse a múltiples transacciones, pero cada transacción, si aplica comisión, sólo está asociada a una comisión específica.
-- **Tipos_Documentos - Tipos_Doc_por_Tipos_Inv (1:N)** Un tipo de documento puede asociarse con múltiples “tipos de documentos por tipos de inversores”, pero cada tipo de documento por tipo de inversor, solo se aplica con un tipo de documento. 
-- **Tipos_inversores - Tipos_Doc_por_Tipos_Inv (1:N)** Un tipo de inversor puede asociarse con múltiples “tipos de documentos por tipos de inversores”, pero cada tipo de documento por tipo de inversor, solo se aplica con un tipo de inversor.
-- **Acciones - Acciones_por_Inversores (1:N)** Una acción puede aplicarse a multiples acciones por inversores, pero cada acción por inversor, solo puede relacionarse con una acción.
-- **Inversores - Acciones_por_Inversores (1:N)** Un inversor puede asociarse con múltiples acciones por inversores, pero cada acción por inversor, solo se aplica con un inversor.
-
-</details>
 
 <!-- NUEVO DESPLEGABLE -->
 <details>
@@ -214,3 +180,35 @@ por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposici�
 </div>
 
 </details>
+
+- Establecer las relaciones entre las entidades identificadas. 
+
+
+<!-- DESPLEGABLE -->
+<details>
+   <summary> Identificación de Relaciones</summary>
+
+### Relaciones
+- **Tipos_Documentos - Inversores (1:N)** Un tipo de documento puede estar asociado a múltiples inversores, pero un inversor sólo puede tener un tipo de documento.
+- **Inversores - Cuentas (1:N)** Un inversor puede tener múltiples cuentas, pero cada cuenta sólo puede pertenecer a un inversor.
+- **Cuentas - Saldos_por_Cuentas (1:N)** Una cuenta puede tener múltiples registros de saldos por moneda, pero cada registro de saldo está asociado únicamente a una cuenta y una moneda específica.
+- **Tipos_Inversores - Inversores (1:N)** Un tipo de inversor puede aplicar a múltiples inversores, pero un inversor sólo puede pertenecer a un tipo de inversor.
+- **Acciones - Detalles_Acciones (1:N)** Una acción puede tener múltiples registros de detalles diarios, pero cada detalle diario está asociado únicamente a una acción y una fecha específica.
+- **Acciones - Precios_por_Acciones (1:N)** Una acción puede tener múltiples registros de precios por fecha y hora, pero cada precio está asociado únicamente a una acción y un momento específico.
+- **Tipos_Cuentas - Cuentas (1:N)** Un tipo de cuenta puede aplicar a múltiples cuentas, pero cada cuenta sólo puede ser de un tipo de cuenta.
+- **Tipos_Transacciones - Transacciones (1:N)** Un tipo de transacción puede estar asociado a múltiples transacciones, pero cada transacción sólo puede ser de un tipo de transacción.
+- **Cuentas - Transacciones (1:N)** Una cuenta puede tener múltiples transacciones, pero cada transacción está asociada únicamente a una cuenta.
+- **Monedas - Transacciones (1:N)** Una moneda puede estar involucrada en múltiples transacciones, pero cada transacción sólo se realiza en una moneda específica.
+- **Acciones - Transacciones (1:N)** Una acción puede estar involucrada en múltiples transacciones (compras/ventas), pero cada transacción, si aplica, sólo está asociada a una acción específica.
+- **Comisiones - Transacciones (1:N)** Una comisión puede aplicarse a múltiples transacciones, pero cada transacción, si aplica comisión, sólo está asociada a una comisión específica.
+- **Tipos_Documentos - Tipos_Doc_por_Tipos_Inv (1:N)** Un tipo de documento puede asociarse con múltiples “tipos de documentos por tipos de inversores”, pero cada tipo de documento por tipo de inversor, solo se aplica con un tipo de documento. 
+- **Tipos_inversores - Tipos_Doc_por_Tipos_Inv (1:N)** Un tipo de inversor puede asociarse con múltiples “tipos de documentos por tipos de inversores”, pero cada tipo de documento por tipo de inversor, solo se aplica con un tipo de inversor.
+- **Acciones - Acciones_por_Inversores (1:N)** Una acción puede aplicarse a multiples acciones por inversores, pero cada acción por inversor, solo puede relacionarse con una acción.
+- **Inversores - Acciones_por_Inversores (1:N)** Un inversor puede asociarse con múltiples acciones por inversores, pero cada acción por inversor, solo se aplica con un inversor.
+
+</details>
+
+
+
+
+

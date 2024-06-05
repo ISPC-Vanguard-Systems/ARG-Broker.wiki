@@ -1,10 +1,12 @@
-## Programación - ISPC VANGUARD SYSTEM
+<h2 align='center' >🚀 Programación - ISPC VANGUARD SYSTEM</h3>
+
 Basándose en los _requerimientos funcionales del proyecto_ **ARGBroker Demo**, se solicita:
-1. Identificar las clases del sistema, atributos y métodos.
+### 📍 Identificar las clases del sistema, atributos y métodos.
 
 Estas son las Clases, Atributos y Métodos Identificados:
-
-**Clase Usuario**
+<!-- DESPLEGABLES -->
+<details>
+   <summary> 🚧 Clase Usuario </summary>
 
 | Usuario|
 |-------|
@@ -15,8 +17,10 @@ Estas son las Clases, Atributos y Métodos Identificados:
 |<hr>|
 | getNombre(nombre: String): void|
 | obtenerPortafolio()|
+</details>
 
-**Clase Portafolio**
+<details>
+   <summary> 🚧 Clase Portafolio </summary>
 
 | Portafolio|
 |-------|
@@ -44,8 +48,10 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | calcularPerdida()|
 | conocerMoneda()|
 | conocerAccion()|
+</details>
 
-**Clase Accion**
+<details>
+   <summary> 🚧 Clase Acción</summary>
 
 | Accion|
 |-------|
@@ -75,8 +81,10 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | calcularMontoTotalOperado()|
 | conocerOperacion()|
 | conocerEmpresa()|
+</details>
 
-**Clase Moneda**
+<details>
+   <summary> 🚧 Clase Moneda</summary>
 
 | Moneda |
 |-------|
@@ -86,8 +94,10 @@ Estas son las Clases, Atributos y Métodos Identificados:
 |<hr>|
 | getNombre(nombre: String): void|
 | conocerPais()|
+</details>
 
-**Clase Pais**
+<details>
+   <summary> 🚧 Clase Pais</summary>
 
 | Pais |
 |-------|
@@ -96,7 +106,10 @@ Estas son las Clases, Atributos y Métodos Identificados:
 |<hr>|
 | getNombre()|
 
-**Clase Empresa**
+</details>
+
+<details>
+   <summary> 🚧 Clase Empresa</summary>
 
 | Empresa |
 |-------|
@@ -109,8 +122,10 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | getNombre(nombre: String): void|
 | getSimbolo()|
 | conocerPais()|
+</details>
 
-**Clase Broker**
+<details>
+   <summary> 🚧 Clase Broker</summary>
 
 | Broker |
 |-------|
@@ -118,8 +133,10 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | comision: float|
 |<hr>|
 | calcularComision()|
+</details>
 
-**Clase Operacion**
+<details>
+   <summary> 🚧 Clase Operación</summary>
 
 | Operacion |
 |-------|
@@ -127,9 +144,10 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | descripcion: string|
 |<hr>|
 | getNombre(nombre: String): void|
+</details>
 
 ***
-2. Nombrar las clases, atributos y métodos en base a la nomenclatura acordada con el
+### 📍 Nombrar las clases, atributos y métodos en base a la nomenclatura acordada con el
 equipo.
 
 La Nomeclatura que se decidio utilizar con el equipo de trabajo es la siguiente:
@@ -140,7 +158,7 @@ La Nomeclatura que se decidio utilizar con el equipo de trabajo es la siguiente:
 * **Constantes**: Nombres en mayúscula con guiones bajos para separar palabras.
 
 ***
-3. Identificar las relaciones entre clases.
+### 📍 Identificar las relaciones entre clases.
 
 - Un usuario **(Usuario)** tiene un portafolio **(Portafolio)**.
 - Un portafolio tiene una o más acciones **(Accion)**, a su vez trabaja con una moneda **(Moneda)**.
@@ -150,7 +168,7 @@ La Nomeclatura que se decidio utilizar con el equipo de trabajo es la siguiente:
 
 
 ***
-4. Realizar el diagrama de clases mediante herramientas como draw.io, lucidchart, creately, miro u otro.
+### 📍 Realizar el diagrama de clases mediante herramientas como draw.io, lucidchart, creately, miro u otro.
 
 ![Diagrama ARGBroker](https://github.com/ISPC-Vanguard-Systems/ARG-Broker/assets/66336817/73536dd4-eaac-4980-91b0-b6a8011803ff)
 

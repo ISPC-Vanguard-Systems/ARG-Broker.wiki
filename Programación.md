@@ -147,8 +147,7 @@ Estas son las Clases, Atributos y Métodos Identificados:
 </details>
 
 ***
-### 📍 Nombrar las clases, atributos y métodos en base a la nomenclatura acordada con el
-equipo.
+### 📍 Nombrar las clases, atributos y métodos en base a la nomenclatura acordada con el equipo.
 
 La Nomeclatura que se decidio utilizar con el equipo de trabajo es la siguiente:
 

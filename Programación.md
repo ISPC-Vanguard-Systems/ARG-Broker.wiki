@@ -8,6 +8,8 @@ Estas son las Clases, Atributos y Métodos Identificados:
 <details>
    <summary> 🚧 Clase Usuario </summary>
 
+<div align="center" padding="3px" warp="warp">
+
 | Usuario|
 |-------|
 | nombre: string|
@@ -17,10 +19,14 @@ Estas son las Clases, Atributos y Métodos Identificados:
 |<hr>|
 | getNombre(nombre: String): void|
 | obtenerPortafolio()|
+
+</div>
 </details>
 
 <details>
    <summary> 🚧 Clase Portafolio </summary>
+
+<div align="center" padding="3px" warp="warp">
 
 | Portafolio|
 |-------|
@@ -48,10 +54,14 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | calcularPerdida()|
 | conocerMoneda()|
 | conocerAccion()|
+
+</div>
 </details>
 
 <details>
    <summary> 🚧 Clase Acción</summary>
+
+<div align="center" padding="3px" warp="warp">
 
 | Accion|
 |-------|
@@ -81,10 +91,14 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | calcularMontoTotalOperado()|
 | conocerOperacion()|
 | conocerEmpresa()|
+
+</div>
 </details>
 
 <details>
    <summary> 🚧 Clase Moneda</summary>
+
+<div align="center" padding="3px" warp="warp">
 
 | Moneda |
 |-------|
@@ -94,10 +108,14 @@ Estas son las Clases, Atributos y Métodos Identificados:
 |<hr>|
 | getNombre(nombre: String): void|
 | conocerPais()|
+
+</div>
 </details>
 
 <details>
    <summary> 🚧 Clase Pais</summary>
+
+<div align="center" padding="3px" warp="warp">
 
 | Pais |
 |-------|
@@ -106,10 +124,13 @@ Estas son las Clases, Atributos y Métodos Identificados:
 |<hr>|
 | getNombre()|
 
+</div>
 </details>
 
 <details>
    <summary> 🚧 Clase Empresa</summary>
+
+<div align="center" padding="3px" warp="warp">
 
 | Empresa |
 |-------|
@@ -122,10 +143,14 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | getNombre(nombre: String): void|
 | getSimbolo()|
 | conocerPais()|
+
+</div>
 </details>
 
 <details>
    <summary> 🚧 Clase Broker</summary>
+
+<div align="center" padding="3px" warp="warp">
 
 | Broker |
 |-------|
@@ -133,10 +158,14 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | comision: float|
 |<hr>|
 | calcularComision()|
+
+</div>
 </details>
 
 <details>
    <summary> 🚧 Clase Operación</summary>
+
+<div align="center" padding="3px" warp="warp">
 
 | Operacion |
 |-------|
@@ -144,6 +173,8 @@ Estas son las Clases, Atributos y Métodos Identificados:
 | descripcion: string|
 |<hr>|
 | getNombre(nombre: String): void|
+
+</div>
 </details>
 
 ***

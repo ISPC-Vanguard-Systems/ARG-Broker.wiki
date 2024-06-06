@@ -1,4 +1,4 @@
-<h2 align='center' >🚀 Ética y Deontología Profesional - ISPC VANGUARD SYSTEM</h3>
+<h2 align='center' >🚀 Ética y Deontología Profesional - ISPC VANGUARD SYSTEMS</h3>
 
 ### 📍 Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con qué cláusulas.
 

@@ -1,7 +1,8 @@
 <h2 align='center' >🚀 Base de Datos - ISPC VANGUARD SYSTEMS</h3>
 
 ### 📍 Diagrama Entidad-Relacion
-![Diagrama Entidad-Relacion](https://github.com/ISPC-Vanguard-Systems/ARG-Broker/blob/main/media/Vanguard%20_%20Diagrama%20E-R%20_%20Proyecto%20integrador.png?raw=true)
+
+![Vanguard _ Diagrama E-R _ Proyecto integrador](https://github.com/ISPC-Vanguard-Systems/ARG-Broker/assets/66336817/11b19d38-8c2c-4284-a239-c9b2b2759b55)
 
 <!-- SUBTITULO -->
 ## Consignas propuestas para Base de Datos

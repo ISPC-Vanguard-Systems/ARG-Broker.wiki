@@ -1,4 +1,4 @@
-<h2 align='center' >🚀 Base de Datos - ISPC VANGUARD SYSTEM</h3>
+<h2 align='center' >🚀 Base de Datos - ISPC VANGUARD SYSTEMS</h3>
 
 ### 📍 Diagrama Entidad-Relacion
 ![Diagrama Entidad-Relacion](https://github.com/ISPC-Vanguard-Systems/ARG-Broker/blob/main/media/Vanguard%20_%20Diagrama%20E-R%20_%20Proyecto%20integrador.png?raw=true)

@@ -1,4 +1,4 @@
-<h1 align='center' >Trabajo Practico Integrador - Modulo Programador</h1>
+<h1 align='center' >Trabajo Práctico Integrador - Módulo Programador</h1>
 
 <h2 align='center' >📍 Introducción</h2>
 <br>
@@ -34,7 +34,7 @@ El objetivo primordial es el desarrollo de una aplicación que capacite a los us
 
 <div align="center"> 
  
-|Participantes|Correo electronico|Perfil|
+|Participantes|Correo electrónico|Perfil|
 |:---:|:---:|:---:|
 |**Maxi Moncada**|[![Correo](https://img.shields.io/badge/correo-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maxilucianomoncada@gmail.com)|[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maxidevv)|
 |**Agustina Muñoz**|[![Correo](https://img.shields.io/badge/correo-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guada20munozarruti@gmail.com)| [![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Agumunozarruti)|
